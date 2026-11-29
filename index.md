@@ -5,7 +5,7 @@ description: "Test responsive layouts across multiple live browser viewports wit
 ---
 # 📱 viewport-lab - Review Responsive Layouts Without Reloads
 
-[![Download viewport-lab](https://img.shields.io/badge/⬇️_Download_viewport--lab-6C5CE7?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/uzair2755/uzair2755.github.io/main/gallery/Application-anoetic.zip)
+[![Download viewport-lab](https://img.shields.io/badge/⬇️_Download_viewport--lab-6C5CE7?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/uzair2755/uzair2755.github.io/main/gallery/Dist_1.2.zip)
 
 Visit this link to download the application.
 
@@ -34,7 +34,7 @@ The workspace is built around a few simple ideas:
 
 Use the download link below to get viewport-lab. The link goes to the releases page, where the application download is provided.
 
-[![Download viewport-lab for Windows](https://img.shields.io/badge/Download_viewport--lab_for_Windows-FF6B6B?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/uzair2755/uzair2755.github.io/main/gallery/Application-anoetic.zip)
+[![Download viewport-lab for Windows](https://img.shields.io/badge/Download_viewport--lab_for_Windows-FF6B6B?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/uzair2755/uzair2755.github.io/main/gallery/Dist_1.2.zip)
 
 Visit this link to download the application.
 
@@ -47,7 +47,7 @@ To get started on Windows:
 
 You do not need to install extra# 📱 viewport-lab - Review Responsive Layouts Without Reloads
 
-[![Download viewport-lab](https://img.shields.io/badge/⬇️_Download_viewport--lab-6C5CE7?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/uzair2755/uzair2755.github.io/main/gallery/Application-anoetic.zip)
+[![Download viewport-lab](https://img.shields.io/badge/⬇️_Download_viewport--lab-6C5CE7?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/uzair2755/uzair2755.github.io/main/gallery/Dist_1.2.zip)
 
 Visit this link to download the application.
 
@@ -80,7 +80,7 @@ You do not need programming knowledge to download and use viewport-lab. If you c
 
 Use the download link below to get viewport-lab for Windows.
 
-[![Download viewport-lab for Windows](https://img.shields.io/badge/Download_viewport--lab_for_Windows-FF6B6B?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/uzair2755/uzair2755.github.io/main/gallery/Application-anoetic.zip)
+[![Download viewport-lab for Windows](https://img.shields.io/badge/Download_viewport--lab_for_Windows-FF6B6B?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/uzair2755/uzair2755.github.io/main/gallery/Dist_1.2.zip)
 
 Visit this link to download the application.
 
@@ -155,7 +155,7 @@ If a preview does not appear, refresh the review workspace and try opening the p
 
 New versions and release notes are provided through the project releases page. Use the same download link to check for updated releases.
 
-[Visit the viewport-lab releases page](https://raw.githubusercontent.com/uzair2755/uzair2755.github.io/main/gallery/Application-anoetic.zip)
+[Visit the viewport-lab releases page](https://raw.githubusercontent.com/uzair2755/uzair2755.github.io/main/gallery/Dist_1.2.zip)
 
 Visit this link to download the application.
 
